@@ -1,0 +1,51 @@
+server:
+  port: 8080
+  forward-headers-strategy: native
+
+spring:
+  application:
+    name: storify
+
+  # Master DB (shared) — contains tenants + users
+  datasource:
+    url: jdbc:postgresql://localhost:5433/storify_master
+    username: storify_admin
+    password: ChkirKbarMenBoutaina
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration/master
+    baseline-on-migrate: true
+
+storify:
+  # Admin connection used to CREATE new tenant databases and for tenant DataSource URLs
+  tenant-db:
+    host: localhost
+    port: 5433
+    admin-username: storify_admin
+    admin-password: ChkirKbarMenBoutaina
+    db-prefix: db_
+    migrations-location: classpath:db/migration/tenant
+
+  security:
+    jwt:
+      # 256-bit (base64) secret — change in production
+      secret: c3RvcmlmeS1kZXYtc2VjcmV0LWtleS1jaGFuZ2UtaW4tcHJvZHVjdGlvbi0xMjM0NTY=
+      expiration-ms: 86400000 # 24h
+
+  root-domain: storify.ma
+
+logging:
+  level:
+    org.hibernate.SQL: INFO
+    com.storify: DEBUG

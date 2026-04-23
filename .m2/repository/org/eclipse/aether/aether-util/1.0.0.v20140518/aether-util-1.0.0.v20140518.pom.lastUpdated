@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Apr 23 00:28:30 WEST 2026
+db09bb06d2065a0e6ed2d35adbdcbc519f5e6117@default-nexus_asbuild-https\://nexus.sx.cegedim.cloud/repository/Public/.lastUpdated=1776900509994
+https\://nexus.sx.cegedim.cloud/repository/Public/.error=Could not transfer artifact org.eclipse.aether\:aether-util\:pom\:1.0.0.v20140518 from/to nexus_asbuild (https\://nexus.sx.cegedim.cloud/repository/Public)\: nexus.sx.cegedim.cloud
+https\://repo.maven.apache.org/maven2/.lastUpdated=1776900510074

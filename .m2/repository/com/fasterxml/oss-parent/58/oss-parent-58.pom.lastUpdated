@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Apr 22 23:53:14 WEST 2026
+db09bb06d2065a0e6ed2d35adbdcbc519f5e6117@default-nexus_asbuild-https\://nexus.sx.cegedim.cloud/repository/Public/.lastUpdated=1776898394097
+https\://nexus.sx.cegedim.cloud/repository/Public/.error=Could not transfer artifact com.fasterxml\:oss-parent\:pom\:58 from/to nexus_asbuild (https\://nexus.sx.cegedim.cloud/repository/Public)\: nexus.sx.cegedim.cloud
+https\://repo.maven.apache.org/maven2/.lastUpdated=1776898394238
